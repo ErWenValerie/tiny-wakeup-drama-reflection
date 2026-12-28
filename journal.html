@@ -123,6 +123,12 @@ a{color:inherit;text-decoration:none}
  .credits-grid .credit-value{font-size:clamp(11px,2.3vw,15px);line-height:1.5;overflow-wrap:anywhere}
 }
 
+
+/* Match the Introduction heading to the Part headings; slightly enlarge the three Part subtitles. */
+.journal-intro>.part-heading{margin:0 0 22px}
+.journal-part .part-subtitle{font-size:19px;line-height:1.5}
+@media(max-width:650px){.journal-part .part-subtitle{font-size:18px}}
+
 </style>
 </head>
 <body>
@@ -145,7 +151,7 @@ a{color:inherit;text-decoration:none}
 
 <main class="journal-body">
   <section class="journal-intro" id="introduction">
-    <p class="intro-kicker">Introduction</p>
+    <h2 class="part-heading">Introduction</h2>
     <p>Creating an animation with AI is not simply a matter of telling it what to make and waiting for the result. Sometimes, we may have an idea without knowing exactly how to express it, or a creative goal without knowing how to bring it to life. Through this little creative experiment, I began to reflect on several questions:</p>
     <ol class="questions">
       <li>How did my initial, vague idea gradually take shape through our dialogue?</li>
