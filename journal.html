@@ -27,7 +27,7 @@ a{color:inherit;text-decoration:none}
 .spine:after{content:"";position:absolute;inset:0 8px;background:repeating-linear-gradient(180deg,transparent 0 12px,#806c4d20 13px,#806c4d20 14px)}
 .page-left h1{position:relative;z-index:1;margin:0 0 30px;max-width:490px;color:var(--ink);font:700 clamp(38px,4vw,59px)/1.02 'Fraunces',Georgia,serif;letter-spacing:-.048em;text-wrap:balance}
 .page-left .subtitle{position:relative;z-index:1;max-width:455px;margin:0;color:#5c6b60;font:500 clamp(15px,1.3vw,18px)/1.75 'LXGW WenKai','DM Sans',serif}
-.quill-art{position:relative;z-index:1;width:min(78%,390px);height:auto;overflow:visible;transform:rotate(5deg);filter:drop-shadow(4px 8px 5px #493b2b20)}
+.quill-art{position:relative;z-index:1;width:min(94%,480px);max-height:92%;height:auto;object-fit:contain;transform:none;filter:drop-shadow(4px 8px 5px #493b2b20)}
 .read-more{position:absolute;z-index:5;bottom:7.5vh;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;color:#765d49;font:600 12px 'Fraunces',Georgia,serif;letter-spacing:.05em}
 .read-more .arrow{font:400 26px/1 'DM Sans',sans-serif;animation:float 1.65s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
@@ -68,60 +68,7 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="spine" aria-hidden="true"></div>
     <div class="page page-right">
-      <svg class="quill-art" viewBox="0 0 520 500" role="img" aria-label="A vintage scrapbook collage with a feather quill, ink bottle, old map, postcard and pressed flowers">
-        <defs>
-          <linearGradient id="paperScrap" x2="1" y2="1"><stop stop-color="#f3e6ca"/><stop offset="1" stop-color="#cbb28c"/></linearGradient>
-          <linearGradient id="feather" x2="1" y2="1"><stop stop-color="#f8efd9"/><stop offset=".55" stop-color="#c9b18e"/><stop offset="1" stop-color="#806748"/></linearGradient>
-          <linearGradient id="inkGlass" x2="1" y2="1"><stop stop-color="#74816c"/><stop offset=".5" stop-color="#34483b"/><stop offset="1" stop-color="#17291f"/></linearGradient>
-          <linearGradient id="brass" x2="1" y2="1"><stop stop-color="#e6c98d"/><stop offset="1" stop-color="#745333"/></linearGradient>
-          <filter id="scrapShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="4"/><feOffset dx="3" dy="6"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-          <pattern id="mapGrid" width="38" height="30" patternUnits="userSpaceOnUse"><path d="M0 8L13 2 25 11 40 4M-4 27L12 18 26 26 42 16" fill="none" stroke="#978567" stroke-width=".8" opacity=".5"/></pattern>
-        </defs>
-        <g filter="url(#scrapShadow)">
-          <path d="M34 85L395 38 482 100 451 432 69 466 19 377Z" fill="#a98d66" opacity=".45"/>
-          <path d="M47 73L405 35 475 94 447 409 64 443 25 367Z" fill="url(#paperScrap)" stroke="#ad9672" stroke-width="2"/>
-          <path d="M47 73L405 35 475 94 447 409 64 443 25 367Z" fill="url(#mapGrid)" opacity=".8"/>
-          <path d="M67 105L386 72 397 222 82 257Z" fill="#d9c59e" stroke="#9d8764" stroke-width="2"/>
-          <path d="M80 117L375 85 385 211 94 243Z" fill="#a7ad98"/>
-          <path d="M94 224L145 178 190 198 243 137 296 172 365 113 385 211 94 243Z" fill="#7f8977" opacity=".8"/>
-          <path d="M94 224L145 178 190 198 243 137 296 172 365 113" fill="none" stroke="#5e6d5d" stroke-width="3"/>
-          <path d="M298 50L475 42 487 174 306 183Z" fill="#f4e8d2" stroke="#b9a27d" stroke-width="2"/>
-          <path d="M310 61L466 54 474 131 316 143Z" fill="#9da994"/>
-          <path d="M316 128L347 93 372 105 398 77 430 100 466 69 474 131Z" fill="#74806f"/>
-          <path d="M322 154L456 147M323 163L440 156M324 171L422 165" stroke="#9c8768" stroke-width="1.5" opacity=".7"/>
-          <path d="M48 286L188 269 207 400 55 417Z" fill="#eee0c3" stroke="#b8a17b" stroke-width="2"/>
-          <path d="M63 308L178 294M65 322L171 307M67 336L184 321M69 350L169 337M71 364L178 351" stroke="#a18c6c" stroke-width="1.5" opacity=".6"/>
-        </g>
-        <g fill="none" stroke="#8c8b63" stroke-width="2">
-          <path d="M122 393C144 332 151 276 176 226M143 334L111 306M151 305L184 280M164 265L136 245M171 243L198 222"/>
-        </g>
-        <g fill="#b8a16f" stroke="#927b56" stroke-width="1">
-          <ellipse cx="108" cy="302" rx="9" ry="5" transform="rotate(35 108 302)"/><ellipse cx="119" cy="311" rx="8" ry="5"/>
-          <ellipse cx="185" cy="277" rx="9" ry="5" transform="rotate(-30 185 277)"/><ellipse cx="195" cy="220" rx="8" ry="5"/>
-          <circle cx="176" cy="226" r="5"/><circle cx="171" cy="219" r="4"/><circle cx="184" cy="228" r="4"/>
-        </g>
-        <g filter="url(#scrapShadow)" transform="rotate(7 315 245)">
-          <path d="M179 420C233 327 307 179 425 57C422 149 397 231 351 300C308 365 239 408 179 420Z" fill="url(#feather)" stroke="#80684b" stroke-width="2.4"/>
-          <path d="M179 420C264 318 346 171 425 57" fill="none" stroke="#8c704d" stroke-width="4"/>
-          <g fill="none" stroke="#a88d68" stroke-width="1.8" stroke-linecap="round">
-            <path d="M225 355L197 319M246 324L216 286M267 291L239 253M289 256L265 220M311 221L292 188M333 185L318 155M354 150L346 124M375 116L371 91"/>
-            <path d="M226 355L278 348M246 324L302 318M267 291L327 284M289 256L348 250M311 221L367 215M333 185L387 180M354 150L405 146M375 116L416 114"/>
-          </g>
-          <path d="M179 420L160 458 192 433Z" fill="url(#brass)" stroke="#5c452d" stroke-width="2"/>
-          <path d="M160 458L149 478" stroke="#5c452d" stroke-width="3" stroke-linecap="round"/>
-        </g>
-        <g filter="url(#scrapShadow)" transform="rotate(3 383 350)">
-          <path d="M340 291L427 291 438 315 434 333C455 347 461 364 461 389L461 425C461 444 447 456 429 456L337 456C319 456 306 444 306 425L306 389C306 364 315 346 335 333L330 315Z" fill="url(#inkGlass)" stroke="#24382e" stroke-width="4"/>
-          <path d="M338 292L430 292 425 315 341 315Z" fill="#52634e"/>
-          <path d="M349 287L418 287 418 266 349 266Z" fill="url(#brass)" stroke="#6d5234" stroke-width="3"/>
-          <path d="M345 264L422 264 422 250 345 250Z" fill="#493c2d" stroke="#2e3028" stroke-width="3"/>
-          <path d="M323 374C327 351 337 341 349 337" fill="none" stroke="#d7e0c8" stroke-width="5" stroke-linecap="round" opacity=".45"/>
-          <path d="M344 355L421 355 421 397 344 397Z" fill="#d8c49d" stroke="#806847" stroke-width="2"/>
-          <path d="M354 368L410 368M354 377L400 377M354 386L389 386" stroke="#806847" stroke-width="1.5" opacity=".7"/>
-        </g>
-        <g filter="url(#scrapShadow)"><circle cx="449" cy="452" r="25" fill="#8d4437" stroke="#69352d" stroke-width="3"/><circle cx="449" cy="452" r="18" fill="none" stroke="#c58b6b" stroke-width="1.5"/><path d="M449 439L453 448 463 449 455 456 457 466 449 461 441 466 443 456 435 449 445 448Z" fill="none" stroke="#d6a17d" stroke-width="1.3"/></g>
-        <g fill="#4b4535" opacity=".65"><circle cx="274" cy="445" r="3"/><circle cx="287" cy="453" r="2"/><circle cx="295" cy="439" r="1.8"/></g>
-      </svg>
+      <img class="quill-art" src="journal-right-page.jpg" alt="A realistic vintage journal collage with a feather quill, ink bottle, pressed flowers, old papers and a postcard">
     </div>
   </div>
   <a class="read-more" href="#introduction"><span class="arrow" aria-hidden="true">↓</span><span>Read for more</span></a>
