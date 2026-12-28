@@ -225,6 +225,15 @@ a{color:inherit;text-decoration:none}
   const links = [...nav.querySelectorAll('a')];
   function toggleNav(){nav.classList.toggle('visible',window.scrollY > window.innerHeight * .62);}
   const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+  links.forEach(link => {
+    link.addEventListener('click', event => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (!target) return;
+      event.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      history.replaceState(null, '', link.getAttribute('href'));
+    });
+  });
   function updateActive() {
     const marker = window.innerHeight * 0.38;
     let current = sections[0];
