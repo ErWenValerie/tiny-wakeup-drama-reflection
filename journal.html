@@ -55,34 +55,40 @@ a{color:inherit;text-decoration:none}
 @media(max-width:900px){.notebook{width:calc(100vw - 160px);min-height:500px}.page-left h1{font-size:clamp(31px,4.5vw,46px)}.journal-body{width:calc(100% - 190px);margin-left:5vw}.side-index{right:8px;width:112px}}
 @media(max-width:650px){.cover{min-height:100svh;padding:65px 5vw 110px}.notebook{width:92vw;min-height:0;grid-template-columns:1fr;transform:rotate(-.5deg)}.page-left{min-height:330px;padding:38px 30px 34px;clip-path:polygon(1% 1%,99% 0,100% 98%,0 100%)}.page-left h1{font-size:clamp(34px,9vw,46px)}.page-left .subtitle{font-size:14px}.page-right{min-height:260px;padding:25px 30px 35px;clip-path:polygon(0 0,100% 1%,99% 99%,1% 100%)}.quill-art{width:min(58%,250px)}.spine{left:5%;top:135px;bottom:auto;width:90%;height:13px;transform:none;background:linear-gradient(180deg,#79664b12,#59452d24 48%,#fff8e9a8 75%,#6e59361c)}.spine:after{inset:4px 0;background:repeating-linear-gradient(90deg,transparent 0 12px,#806c4d20 13px,#806c4d20 14px)}.read-more{bottom:28px}.journal-body{width:calc(100% - 32px);margin:0 auto;padding:15px 0 90px}.journal-intro,.journal-part{padding:34px 24px;margin-bottom:35px}.journal-intro:before,.journal-part:before{inset:7px}.part-heading{font-size:39px}.part-subtitle{margin-bottom:35px}.subheading{margin-top:36px}.side-index{top:auto;right:8px;bottom:12px;transform:none;width:auto;max-width:calc(100vw - 16px);display:block}.side-index-heading{display:none}.side-index-list{display:flex;flex-wrap:nowrap;overflow-x:auto;box-shadow:0 5px 20px #382f2440}.side-index-list a{flex:0 0 auto;padding:11px 13px;font-size:13px;border-top:0!important}.side-index-list a+a{border-left:1px solid #526052}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.read-more .arrow,.notebook{animation:none}}
+
+/* Full-cover artwork: preserve the complete approved scrapbook composition. */
+.cover{position:relative;display:block;min-height:0;height:auto;padding:0;background:#d8c7aa;overflow:hidden}
+.cover-art{display:block;width:100%;height:auto;object-fit:contain}
+.cover .side-index{position:absolute;z-index:30;top:22.2%;right:0.45%;bottom:auto;left:auto;transform:none;width:10.2%;height:27.8%;display:block;opacity:1;visibility:visible;pointer-events:auto}
+.cover .side-index-heading{display:none}
+.cover .side-index-list{display:flex;flex-direction:column;justify-content:stretch;width:100%;height:100%;overflow:visible;border:0;border-radius:0;background:transparent;box-shadow:none}
+.cover .side-index-list a{display:flex;flex:1;align-items:center;justify-content:center;padding:0;background:transparent!important;border:0!important;color:transparent!important;font-size:0;line-height:1;outline-offset:-3px}
+.cover .side-index-list a:after{display:none}
+.cover .side-index-list a:hover,.cover .side-index-list a:focus-visible{background:#fff3!important;outline:1px solid #f0d58c;border-radius:8px}
+@media(max-width:650px){
+  .cover{min-height:0;height:auto;padding:0}
+  .cover .side-index{top:22.2%;right:0.45%;bottom:auto;width:10.2%;max-width:none;height:27.8%;transform:none}
+  .cover .side-index-list{display:flex;flex-direction:column;overflow:visible}
+  .cover .side-index-list a{flex:1;padding:0;font-size:0}
+}
+
 </style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
 
-<header class="cover" id="cover">
-  <div class="notebook" aria-label="An open, slightly tilted notebook">
-    <div class="page page-left">
-      <h1>A personal reflective journal on the Tiny Wake-up Drama Project</h1>
-      <p class="subtitle">Exploring human–AI co-creation: How does an idea develop through interaction between a human creator and generative AI?</p>
+<header class="cover" id="cover" aria-label="Vintage scrapbook journal cover">
+  <img class="cover-art" src="journal-cover.jpg" alt="An open antique travel journal on old maps, with the project title and subtitle on the left page, and a quill, ink bottle, dried flowers and vintage papers on the right">
+  <nav class="side-index" aria-label="Journal contents">
+    <div class="side-index-heading">Content</div>
+    <div class="side-index-list">
+      <a href="#introduction" class="active" aria-current="location" aria-label="Introduction">Introduction</a>
+      <a href="#part1" aria-label="Part 1">Part 1</a>
+      <a href="#part2" aria-label="Part 2">Part 2</a>
+      <a href="#part3" aria-label="Part 3">Part 3</a>
     </div>
-    <div class="spine" aria-hidden="true"></div>
-    <div class="page page-right">
-      <img class="quill-art" src="journal-right-page.jpg" alt="A realistic vintage journal collage with a feather quill, ink bottle, pressed flowers, old papers and a postcard">
-    </div>
-  </div>
-  <a class="read-more" href="#introduction"><span class="arrow" aria-hidden="true">↓</span><span>Read for more</span></a>
+  </nav>
 </header>
-
-<nav class="side-index" aria-label="Journal contents">
-  <div class="side-index-heading">Content</div>
-  <div class="side-index-list">
-    <a href="#introduction" class="active" aria-current="location">Introduction</a>
-    <a href="#part1">Part 1</a>
-    <a href="#part2">Part 2</a>
-    <a href="#part3">Part 3</a>
-  </div>
-</nav>
 
 <main class="journal-body">
   <section class="journal-intro" id="introduction">
