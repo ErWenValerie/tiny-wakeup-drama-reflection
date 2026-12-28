@@ -16,21 +16,18 @@ body{margin:0;color:var(--ink);font:400 16px/1.75 'DM Sans',Arial,sans-serif;bac
 a{color:inherit;text-decoration:none}
 .grain{position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E")}
 .cover{min-height:100svh;display:grid;place-items:center;padding:7vh 5vw 9vh;position:relative}
-.cover-note{position:absolute;top:4.5vh;left:7vw;color:#778074;font:600 10px/1.4 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;transform:rotate(-3deg)}
+
 .notebook{position:relative;width:min(1120px,88vw);min-height:clamp(470px,61vw,650px);display:grid;grid-template-columns:1fr 1.06fr;transform:rotate(-1.15deg);filter:drop-shadow(0 24px 26px #463b2d25);animation:notebook-arrive 1.1s var(--ease) both}
 @keyframes notebook-arrive{from{opacity:0;transform:translateY(22px) rotate(-2.5deg)}to{opacity:1;transform:translateY(0) rotate(-1.15deg)}}
 .page{position:relative;overflow:hidden;background:linear-gradient(100deg,#f4eddf 0%,#fbf7ee 13%,#f8f2e7 100%);box-shadow:inset 0 0 28px #8d79531a}
 .page:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;background:repeating-linear-gradient(0deg,transparent 0 31px,#c9bda71c 32px,#c9bda71c 33px)}
-.page-left{border-radius:5px 2px 2px 8px;transform:perspective(1000px) rotateY(2deg);padding:9% 9% 8% 11%;clip-path:polygon(1% 1%,98% 0,100% 98%,2% 100%,0 65%)}
-.page-right{border-radius:2px 6px 8px 2px;transform:perspective(1000px) rotateY(-1.5deg);padding:9% 9% 8% 10%;clip-path:polygon(1% 0,99% 1%,100% 98%,2% 100%,0 34%)}
+.page-left{border-radius:5px 2px 2px 8px;transform:perspective(1000px) rotateY(2deg);padding:9% 8% 8% 11%;clip-path:polygon(1% 1%,98% 0,100% 98%,2% 100%,0 65%);display:flex;flex-direction:column;justify-content:center}
+.page-right{border-radius:2px 6px 8px 2px;transform:perspective(1000px) rotateY(-1.5deg);padding:9% 9% 8% 10%;clip-path:polygon(1% 0,99% 1%,100% 98%,2% 100%,0 34%);display:grid;place-items:center}
 .spine{position:absolute;z-index:3;left:49.7%;top:1%;bottom:1%;width:22px;transform:translateX(-50%);background:linear-gradient(90deg,#79664b12,#59452d24 48%,#fff8e9a8 75%,#6e59361c);pointer-events:none}
 .spine:after{content:"";position:absolute;inset:0 8px;background:repeating-linear-gradient(180deg,transparent 0 12px,#806c4d20 13px,#806c4d20 14px)}
-.page-left .small-note{position:relative;z-index:1;color:#7c806f;font:500 13px/1.6 'LXGW WenKai',serif;transform:rotate(-4deg);margin-top:6%}
-.page-left .scribble{position:absolute;z-index:1;left:16%;bottom:17%;width:170px;height:110px;opacity:.55;transform:rotate(-8deg)}
-.page-left .date{position:absolute;z-index:1;left:12%;bottom:9%;font:500 11px 'DM Sans',sans-serif;letter-spacing:.16em;color:#9a8c73}
-.page-right .eyebrow{position:relative;z-index:1;margin:0 0 22px;color:#9a755e;font:700 10px 'DM Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase}
-.page-right h1{position:relative;z-index:1;margin:0 0 25px;max-width:540px;color:var(--ink);font:700 clamp(36px,4.15vw,59px)/1.02 'Fraunces',Georgia,serif;letter-spacing:-.045em}
-.page-right .subtitle{position:relative;z-index:1;max-width:500px;margin:0;color:#5c6b60;font:500 clamp(15px,1.35vw,18px)/1.65 'LXGW WenKai','DM Sans',serif}
+.page-left h1{position:relative;z-index:1;margin:0 0 28px;max-width:500px;color:var(--ink);font:700 clamp(35px,3.8vw,55px)/1.04 'Fraunces',Georgia,serif;letter-spacing:-.045em}
+.page-left .subtitle{position:relative;z-index:1;max-width:470px;margin:0;color:#5c6b60;font:500 clamp(14px,1.25vw,17px)/1.7 'LXGW WenKai','DM Sans',serif}
+.quill-art{position:relative;z-index:1;width:min(78%,390px);height:auto;overflow:visible;transform:rotate(5deg);filter:drop-shadow(4px 8px 5px #493b2b20)}
 .read-more{position:absolute;z-index:5;bottom:7.5vh;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;color:#765d49;font:600 12px 'Fraunces',Georgia,serif;letter-spacing:.05em}
 .read-more .arrow{font:400 26px/1 'DM Sans',sans-serif;animation:float 1.65s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
@@ -47,16 +44,16 @@ a{color:inherit;text-decoration:none}
 .part-heading+.part-subtitle+.subheading{margin-top:0}
 .journal-part p:last-child{margin-bottom:0}
 .part-end{height:1px;width:74px;margin:48px 0 0;background:#b98b6c}
-.side-index{position:fixed;z-index:30;top:50%;right:20px;transform:translateY(-50%);width:174px;display:flex;flex-direction:column;gap:1px}
+.side-index{position:fixed;z-index:30;top:50%;right:20px;transform:translateY(-50%);width:132px;display:flex;flex-direction:column;gap:1px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,visibility .35s ease}.side-index.visible{opacity:1;visibility:visible;pointer-events:auto}
 .side-index-heading{display:block;width:100%;padding:2px 0 3px;text-align:center;color:#3f5144;font:800 15px/1.3 'Fraunces',Georgia,serif;letter-spacing:.04em}
 .side-index-list{overflow:hidden;border:1px solid #657064;border-radius:3px;background:#26332f}
-.side-index-list a{position:relative;display:block;padding:12px 11px;color:#f5f1e9;font:500 12px/1.35 'Fraunces',Georgia,serif;transition:background .2s,color .2s}
+.side-index-list a{position:relative;display:block;padding:11px 9px;color:#f5f1e9;font:500 11px/1.35 'Fraunces',Georgia,serif;transition:background .2s,color .2s}
 .side-index-list a+a{border-top:1px solid #526052}
 .side-index-list a:hover,.side-index-list a.active{background:#3b4940}
 .side-index-list a.active{font-weight:700}
 .side-index-list a.active:after{content:"";position:absolute;right:0;top:50%;width:3px;height:21px;transform:translateY(-50%);border-radius:2px 0 0 2px;background:#E8C978}
-@media(max-width:900px){.notebook{width:94vw;min-height:500px}.page-right h1{font-size:clamp(32px,5vw,48px)}.journal-body{width:calc(100% - 230px);margin-left:5vw}.side-index{right:8px;width:160px}}
-@media(max-width:650px){.cover{min-height:100svh;padding:65px 5vw 110px}.cover-note{top:22px;left:7vw}.notebook{width:92vw;min-height:0;grid-template-columns:1fr;transform:rotate(-.5deg)}.page-left{min-height:150px;padding:28px 30px 20px;clip-path:polygon(1% 1%,99% 0,100% 98%,0 100%)}.page-left .small-note{margin:0;font-size:11px}.page-left .scribble{width:90px;height:58px;left:auto;right:10%;bottom:13%}.page-left .date{display:none}.page-right{min-height:390px;padding:38px 30px 45px;clip-path:polygon(0 0,100% 1%,99% 99%,1% 100%)}.page-right h1{font-size:clamp(35px,10vw,48px)}.page-right .subtitle{font-size:15px}.spine{left:5%;top:135px;bottom:auto;width:90%;height:13px;transform:none;background:linear-gradient(180deg,#79664b12,#59452d24 48%,#fff8e9a8 75%,#6e59361c)}.spine:after{inset:4px 0;background:repeating-linear-gradient(90deg,transparent 0 12px,#806c4d20 13px,#806c4d20 14px)}.read-more{bottom:28px}.journal-body{width:calc(100% - 32px);margin:0 auto;padding:15px 0 90px}.journal-intro,.journal-part{padding:34px 24px;margin-bottom:35px}.journal-intro:before,.journal-part:before{inset:7px}.part-heading{font-size:39px}.part-subtitle{margin-bottom:35px}.subheading{margin-top:36px}.side-index{top:auto;right:8px;bottom:12px;transform:none;width:auto;max-width:calc(100vw - 16px);display:block}.side-index-heading{display:none}.side-index-list{display:flex;flex-wrap:nowrap;overflow-x:auto;box-shadow:0 5px 20px #382f2440}.side-index-list a{flex:0 0 auto;padding:10px 12px;font-size:11px;border-top:0!important}.side-index-list a+a{border-left:1px solid #526052}}
+@media(max-width:900px){.notebook{width:94vw;min-height:500px}.page-left h1{font-size:clamp(31px,4.5vw,46px)}.journal-body{width:calc(100% - 230px);margin-left:5vw}.side-index{right:8px;width:132px}}
+@media(max-width:650px){.cover{min-height:100svh;padding:65px 5vw 110px}.notebook{width:92vw;min-height:0;grid-template-columns:1fr;transform:rotate(-.5deg)}.page-left{min-height:330px;padding:38px 30px 34px;clip-path:polygon(1% 1%,99% 0,100% 98%,0 100%)}.page-left h1{font-size:clamp(34px,9vw,46px)}.page-left .subtitle{font-size:14px}.page-right{min-height:260px;padding:25px 30px 35px;clip-path:polygon(0 0,100% 1%,99% 99%,1% 100%)}.quill-art{width:min(58%,250px)}.spine{left:5%;top:135px;bottom:auto;width:90%;height:13px;transform:none;background:linear-gradient(180deg,#79664b12,#59452d24 48%,#fff8e9a8 75%,#6e59361c)}.spine:after{inset:4px 0;background:repeating-linear-gradient(90deg,transparent 0 12px,#806c4d20 13px,#806c4d20 14px)}.read-more{bottom:28px}.journal-body{width:calc(100% - 32px);margin:0 auto;padding:15px 0 90px}.journal-intro,.journal-part{padding:34px 24px;margin-bottom:35px}.journal-intro:before,.journal-part:before{inset:7px}.part-heading{font-size:39px}.part-subtitle{margin-bottom:35px}.subheading{margin-top:36px}.side-index{top:auto;right:8px;bottom:12px;transform:none;width:auto;max-width:calc(100vw - 16px);display:block}.side-index-heading{display:none}.side-index-list{display:flex;flex-wrap:nowrap;overflow-x:auto;box-shadow:0 5px 20px #382f2440}.side-index-list a{flex:0 0 auto;padding:10px 12px;font-size:11px;border-top:0!important}.side-index-list a+a{border-left:1px solid #526052}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.read-more .arrow,.notebook{animation:none}}
 </style>
 </head>
@@ -64,21 +61,26 @@ a{color:inherit;text-decoration:none}
 <div class="grain" aria-hidden="true"></div>
 
 <header class="cover" id="cover">
-  <div class="cover-note">A little record of making something</div>
   <div class="notebook" aria-label="An open, slightly tilted notebook">
     <div class="page page-left">
-      <p class="small-note">A few thoughts, ideas<br>and things that took<br>an unexpected turn.</p>
-      <svg class="scribble" viewBox="0 0 170 110" fill="none" aria-hidden="true">
-        <path d="M8 78C28 24 46 14 56 40C66 67 41 89 30 70C17 47 69 9 88 35C106 59 67 95 80 100C94 105 116 47 135 47C148 47 148 66 160 61" stroke="#9b8265" stroke-width="1.8" stroke-linecap="round"/>
-        <path d="M111 15l9 9 18-19M119 87l8 8 16-17" stroke="#a85e49" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-      <span class="date">NOTES FROM THE CREATIVE PROCESS</span>
+      <h1>A personal reflective journal on the Tiny Wake-up Drama Project</h1>
+      <p class="subtitle">Exploring human–AI co-creation: How does an idea develop through interaction between a human creator and generative AI?</p>
     </div>
     <div class="spine" aria-hidden="true"></div>
     <div class="page page-right">
-      <p class="eyebrow">THE TINY WAKE-UP DRAMA PROJECT</p>
-      <h1>A personal reflective journal on the Tiny Wake-up Drama Project</h1>
-      <p class="subtitle">Exploring human–AI co-creation: How does an idea develop through interaction between a human creator and generative AI?</p>
+      <svg class="quill-art" viewBox="0 0 420 500" role="img" aria-label="A vintage feather quill and ink bottle illustration">
+        <defs><linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f1df"/><stop offset=".55" stop-color="#d9c7a7"/><stop offset="1" stop-color="#a78b69"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#53665a"/><stop offset=".5" stop-color="#263b32"/><stop offset="1" stop-color="#172820"/></linearGradient></defs>
+        <path d="M102 350C142 270 181 174 301 48C291 139 268 219 208 290C176 329 137 349 102 350Z" fill="url(#feather)" stroke="#947b5b" stroke-width="3"/>
+        <path d="M105 351C173 265 229 160 301 49M151 290L123 251M177 252L147 208M204 210L179 170M231 166L211 130M257 121L244 91M139 309L190 301M165 267L220 263M192 225L245 223M220 183L265 181M247 143L280 143" fill="none" stroke="#a58b69" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M103 351L84 391L112 371Z" fill="#8a765d" stroke="#715e49" stroke-width="2"/>
+        <path d="M90 388L70 420" stroke="#574b3b" stroke-width="4" stroke-linecap="round"/>
+        <path d="M222 352C222 331 238 315 259 315H319C340 315 356 331 356 352V421C356 441 340 456 320 456H258C238 456 222 441 222 421Z" fill="url(#glass)" stroke="#26332f" stroke-width="4"/>
+        <path d="M244 316V291H334V316M250 290V271H328V290" fill="#8b6b4d" stroke="#5e4a37" stroke-width="4"/>
+        <path d="M243 369C270 360 309 360 336 369V419C336 430 327 439 315 439H263C251 439 243 430 243 419Z" fill="#18251f" opacity=".65"/>
+        <path d="M246 337C253 328 263 325 273 327" fill="none" stroke="#d9d0b8" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+        <path d="M209 455C247 470 322 474 370 449" fill="none" stroke="#a58b69" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+        <path d="M62 115l8 13 14-8M354 170l10 7 9-12" fill="none" stroke="#a85e49" stroke-width="2" stroke-linecap="round"/>
+      </svg>
     </div>
   </div>
   <a class="read-more" href="#introduction"><span class="arrow" aria-hidden="true">↓</span><span>Read for more</span></a>
@@ -156,6 +158,7 @@ a{color:inherit;text-decoration:none}
   const nav = document.querySelector('.side-index');
   if (!nav) return;
   const links = [...nav.querySelectorAll('a')];
+  function toggleNav(){nav.classList.toggle('visible',window.scrollY > window.innerHeight * .62);}
   const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
   function updateActive() {
     const marker = window.innerHeight * 0.38;
@@ -169,6 +172,9 @@ a{color:inherit;text-decoration:none}
     });
   }
   window.addEventListener('scroll', updateActive, {passive:true});
+  window.addEventListener('scroll', toggleNav, {passive:true});
+  window.addEventListener('resize', toggleNav);
+  toggleNav();
   window.addEventListener('resize', updateActive);
   updateActive();
 })();
