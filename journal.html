@@ -68,18 +68,59 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="spine" aria-hidden="true"></div>
     <div class="page page-right">
-      <svg class="quill-art" viewBox="0 0 420 500" role="img" aria-label="A vintage feather quill and ink bottle illustration">
-        <defs><linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f1df"/><stop offset=".55" stop-color="#d9c7a7"/><stop offset="1" stop-color="#a78b69"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#53665a"/><stop offset=".5" stop-color="#263b32"/><stop offset="1" stop-color="#172820"/></linearGradient></defs>
-        <path d="M102 350C142 270 181 174 301 48C291 139 268 219 208 290C176 329 137 349 102 350Z" fill="url(#feather)" stroke="#947b5b" stroke-width="3"/>
-        <path d="M105 351C173 265 229 160 301 49M151 290L123 251M177 252L147 208M204 210L179 170M231 166L211 130M257 121L244 91M139 309L190 301M165 267L220 263M192 225L245 223M220 183L265 181M247 143L280 143" fill="none" stroke="#a58b69" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M103 351L84 391L112 371Z" fill="#8a765d" stroke="#715e49" stroke-width="2"/>
-        <path d="M90 388L70 420" stroke="#574b3b" stroke-width="4" stroke-linecap="round"/>
-        <path d="M222 352C222 331 238 315 259 315H319C340 315 356 331 356 352V421C356 441 340 456 320 456H258C238 456 222 441 222 421Z" fill="url(#glass)" stroke="#26332f" stroke-width="4"/>
-        <path d="M244 316V291H334V316M250 290V271H328V290" fill="#8b6b4d" stroke="#5e4a37" stroke-width="4"/>
-        <path d="M243 369C270 360 309 360 336 369V419C336 430 327 439 315 439H263C251 439 243 430 243 419Z" fill="#18251f" opacity=".65"/>
-        <path d="M246 337C253 328 263 325 273 327" fill="none" stroke="#d9d0b8" stroke-width="5" stroke-linecap="round" opacity=".65"/>
-        <path d="M209 455C247 470 322 474 370 449" fill="none" stroke="#a58b69" stroke-width="2" stroke-linecap="round" opacity=".6"/>
-        <path d="M62 115l8 13 14-8M354 170l10 7 9-12" fill="none" stroke="#a85e49" stroke-width="2" stroke-linecap="round"/>
+      <svg class="quill-art" viewBox="0 0 520 500" role="img" aria-label="A vintage scrapbook collage with a feather quill, ink bottle, old map, postcard and pressed flowers">
+        <defs>
+          <linearGradient id="paperScrap" x2="1" y2="1"><stop stop-color="#f3e6ca"/><stop offset="1" stop-color="#cbb28c"/></linearGradient>
+          <linearGradient id="feather" x2="1" y2="1"><stop stop-color="#f8efd9"/><stop offset=".55" stop-color="#c9b18e"/><stop offset="1" stop-color="#806748"/></linearGradient>
+          <linearGradient id="inkGlass" x2="1" y2="1"><stop stop-color="#74816c"/><stop offset=".5" stop-color="#34483b"/><stop offset="1" stop-color="#17291f"/></linearGradient>
+          <linearGradient id="brass" x2="1" y2="1"><stop stop-color="#e6c98d"/><stop offset="1" stop-color="#745333"/></linearGradient>
+          <filter id="scrapShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="4"/><feOffset dx="3" dy="6"/><feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <pattern id="mapGrid" width="38" height="30" patternUnits="userSpaceOnUse"><path d="M0 8L13 2 25 11 40 4M-4 27L12 18 26 26 42 16" fill="none" stroke="#978567" stroke-width=".8" opacity=".5"/></pattern>
+        </defs>
+        <g filter="url(#scrapShadow)">
+          <path d="M34 85L395 38 482 100 451 432 69 466 19 377Z" fill="#a98d66" opacity=".45"/>
+          <path d="M47 73L405 35 475 94 447 409 64 443 25 367Z" fill="url(#paperScrap)" stroke="#ad9672" stroke-width="2"/>
+          <path d="M47 73L405 35 475 94 447 409 64 443 25 367Z" fill="url(#mapGrid)" opacity=".8"/>
+          <path d="M67 105L386 72 397 222 82 257Z" fill="#d9c59e" stroke="#9d8764" stroke-width="2"/>
+          <path d="M80 117L375 85 385 211 94 243Z" fill="#a7ad98"/>
+          <path d="M94 224L145 178 190 198 243 137 296 172 365 113 385 211 94 243Z" fill="#7f8977" opacity=".8"/>
+          <path d="M94 224L145 178 190 198 243 137 296 172 365 113" fill="none" stroke="#5e6d5d" stroke-width="3"/>
+          <path d="M298 50L475 42 487 174 306 183Z" fill="#f4e8d2" stroke="#b9a27d" stroke-width="2"/>
+          <path d="M310 61L466 54 474 131 316 143Z" fill="#9da994"/>
+          <path d="M316 128L347 93 372 105 398 77 430 100 466 69 474 131Z" fill="#74806f"/>
+          <path d="M322 154L456 147M323 163L440 156M324 171L422 165" stroke="#9c8768" stroke-width="1.5" opacity=".7"/>
+          <path d="M48 286L188 269 207 400 55 417Z" fill="#eee0c3" stroke="#b8a17b" stroke-width="2"/>
+          <path d="M63 308L178 294M65 322L171 307M67 336L184 321M69 350L169 337M71 364L178 351" stroke="#a18c6c" stroke-width="1.5" opacity=".6"/>
+        </g>
+        <g fill="none" stroke="#8c8b63" stroke-width="2">
+          <path d="M122 393C144 332 151 276 176 226M143 334L111 306M151 305L184 280M164 265L136 245M171 243L198 222"/>
+        </g>
+        <g fill="#b8a16f" stroke="#927b56" stroke-width="1">
+          <ellipse cx="108" cy="302" rx="9" ry="5" transform="rotate(35 108 302)"/><ellipse cx="119" cy="311" rx="8" ry="5"/>
+          <ellipse cx="185" cy="277" rx="9" ry="5" transform="rotate(-30 185 277)"/><ellipse cx="195" cy="220" rx="8" ry="5"/>
+          <circle cx="176" cy="226" r="5"/><circle cx="171" cy="219" r="4"/><circle cx="184" cy="228" r="4"/>
+        </g>
+        <g filter="url(#scrapShadow)" transform="rotate(7 315 245)">
+          <path d="M179 420C233 327 307 179 425 57C422 149 397 231 351 300C308 365 239 408 179 420Z" fill="url(#feather)" stroke="#80684b" stroke-width="2.4"/>
+          <path d="M179 420C264 318 346 171 425 57" fill="none" stroke="#8c704d" stroke-width="4"/>
+          <g fill="none" stroke="#a88d68" stroke-width="1.8" stroke-linecap="round">
+            <path d="M225 355L197 319M246 324L216 286M267 291L239 253M289 256L265 220M311 221L292 188M333 185L318 155M354 150L346 124M375 116L371 91"/>
+            <path d="M226 355L278 348M246 324L302 318M267 291L327 284M289 256L348 250M311 221L367 215M333 185L387 180M354 150L405 146M375 116L416 114"/>
+          </g>
+          <path d="M179 420L160 458 192 433Z" fill="url(#brass)" stroke="#5c452d" stroke-width="2"/>
+          <path d="M160 458L149 478" stroke="#5c452d" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <g filter="url(#scrapShadow)" transform="rotate(3 383 350)">
+          <path d="M340 291L427 291 438 315 434 333C455 347 461 364 461 389L461 425C461 444 447 456 429 456L337 456C319 456 306 444 306 425L306 389C306 364 315 346 335 333L330 315Z" fill="url(#inkGlass)" stroke="#24382e" stroke-width="4"/>
+          <path d="M338 292L430 292 425 315 341 315Z" fill="#52634e"/>
+          <path d="M349 287L418 287 418 266 349 266Z" fill="url(#brass)" stroke="#6d5234" stroke-width="3"/>
+          <path d="M345 264L422 264 422 250 345 250Z" fill="#493c2d" stroke="#2e3028" stroke-width="3"/>
+          <path d="M323 374C327 351 337 341 349 337" fill="none" stroke="#d7e0c8" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+          <path d="M344 355L421 355 421 397 344 397Z" fill="#d8c49d" stroke="#806847" stroke-width="2"/>
+          <path d="M354 368L410 368M354 377L400 377M354 386L389 386" stroke="#806847" stroke-width="1.5" opacity=".7"/>
+        </g>
+        <g filter="url(#scrapShadow)"><circle cx="449" cy="452" r="25" fill="#8d4437" stroke="#69352d" stroke-width="3"/><circle cx="449" cy="452" r="18" fill="none" stroke="#c58b6b" stroke-width="1.5"/><path d="M449 439L453 448 463 449 455 456 457 466 449 461 441 466 443 456 435 449 445 448Z" fill="none" stroke="#d6a17d" stroke-width="1.3"/></g>
+        <g fill="#4b4535" opacity=".65"><circle cx="274" cy="445" r="3"/><circle cx="287" cy="453" r="2"/><circle cx="295" cy="439" r="1.8"/></g>
       </svg>
     </div>
   </div>
