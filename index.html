@@ -485,6 +485,12 @@ html,body{background:#f4efdf!important;background-image:none!important}
 .journal-float:focus-visible{outline:2px solid #a85e49;outline-offset:7px;border-radius:8px}
 @media(max-width:600px){.journal-float{right:8px;top:calc(50% + 130px);bottom:auto;gap:2px}.journal-float-title{font-size:14px}.journal-float-subtitle{font-size:9px}.journal-mini-book{width:45px;height:56px}.journal-hand{font-size:23px;left:-18px}}
 @media(prefers-reduced-motion:reduce){.journal-float,.journal-hand{animation:none}}
+
+
+/* Keep the chapter and credits headings the same size as the main title */
+.section h2,.credits h2{font-size:clamp(42px,5vw,64px)!important}
+@media(max-width:820px){.section h2,.credits h2{font-size:clamp(40px,9vw,62px)!important}}
+@media(max-width:480px){.section h2,.credits h2{font-size:clamp(34px,9vw,43px)!important}}
 </style></head>
 <body><a class="journal-float" href="https://erwenvalerie.github.io/tiny-wakeup-drama-reflection/journal.html" aria-label="Open Reflective Journal: Human–AI Co-Creation">
   <span class="journal-float-copy"><span class="journal-float-title">Reflective Journal</span><span class="journal-float-subtitle">Human–AI Co-Creation</span></span>
