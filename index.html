@@ -466,8 +466,31 @@ html,body{background:#f4efdf!important;background-image:none!important}
 .side-index-list a.active::after{content:"";position:absolute;right:0;top:50%;width:3px;height:21px;transform:translateY(-50%);border-radius:2px 0 0 2px;background:#E8C978}
 @media(max-width:600px){.side-index{right:8px;width:124px}.side-index-heading{font-size:14px}.side-index-list a{padding:10px 10px;font-size:12px}}
 
+/* Floating reflective journal entrance */
+.journal-float{position:fixed;right:clamp(22px,4vw,58px);bottom:clamp(24px,5vh,48px);z-index:75;display:flex;align-items:center;gap:13px;color:var(--ink);text-decoration:none;filter:drop-shadow(0 8px 12px #24282024);animation:journal-drift 4s ease-in-out infinite}
+.journal-float-copy{display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right}
+.journal-float-title{font:600 17px/1.2 'Fraunces',Georgia,serif;letter-spacing:-.02em;color:#344238}
+.journal-float-subtitle{font:500 11px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.035em;color:#68766c}
+.journal-mini-book{position:relative;display:block;width:57px;height:70px;transform:rotate(5deg);perspective:100px}
+.journal-mini-book:before{content:'';position:absolute;inset:5px 2px 2px 8px;border-radius:4px 7px 7px 4px;background:repeating-linear-gradient(90deg,#e8dfc9 0 2px,#c9bea6 2px 3px);box-shadow:2px 3px 5px #24282035}
+.journal-book-cover{position:absolute;inset:1px 7px 5px 1px;border-radius:4px 7px 7px 4px;background:linear-gradient(105deg,#263b31 0%,#405744 72%,#263b31 100%);border:1px solid #1f3028;box-shadow:inset 3px 0 0 #71806a55,inset -2px 0 0 #17251e55,2px 4px 7px #24282035}
+.journal-book-cover:before{content:'';position:absolute;inset:7px 6px 7px 9px;border:1px solid #d8c9a4a6;border-radius:2px}
+.journal-book-cover:after{content:'✿';position:absolute;left:50%;top:50%;transform:translate(-50%,-54%);font:22px Georgia,serif;color:#e4d5b3;text-shadow:0 1px 1px #17251e}
+.journal-book-spine{position:absolute;left:6px;top:3px;bottom:6px;width:5px;border-left:1px solid #b9a98288;border-right:1px solid #17251e88;z-index:2}
+.journal-book-ribbon{position:absolute;right:11px;bottom:-3px;width:8px;height:20px;background:#a85e49;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%);z-index:3}
+.journal-hand{position:absolute;right:-13px;bottom:-8px;z-index:4;font:30px/1 Georgia,serif;color:#a85e49;text-shadow:0 2px 2px #eee7d9;transform:rotate(-24deg);animation:journal-tap 1.25s ease-in-out infinite}
+@keyframes journal-drift{0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes journal-tap{0%,100%{translate:0 0;rotate:0deg}45%{translate:-3px 4px;rotate:-7deg}65%{translate:-1px 1px;rotate:-3deg}}
+.journal-float:hover .journal-mini-book{transform:rotate(0deg) translateY(-3px);transition:transform .25s ease}
+.journal-float:focus-visible{outline:2px solid #a85e49;outline-offset:7px;border-radius:8px}
+@media(max-width:600px){.journal-float{right:16px;bottom:18px;gap:8px}.journal-float-title{font-size:14px}.journal-float-subtitle{font-size:9px}.journal-mini-book{width:46px;height:58px}.journal-hand{font-size:24px;right:-11px}}
+@media(prefers-reduced-motion:reduce){.journal-float,.journal-hand{animation:none}}
 </style></head>
-<body><div class="grain" aria-hidden="true"></div>
+<body><a class="journal-float" href="https://erwenvalerie.github.io/tiny-wakeup-drama-reflection/journal.html" aria-label="Open Reflective Journal: Human–AI Co-Creation">
+  <span class="journal-float-copy"><span class="journal-float-title">Reflective Journal</span><span class="journal-float-subtitle">Human–AI Co-Creation</span></span>
+  <span class="journal-mini-book" aria-hidden="true"><span class="journal-book-cover"></span><span class="journal-book-spine"></span><span class="journal-book-ribbon"></span><span class="journal-hand">☞</span></span>
+</a>
+<div class="grain" aria-hidden="true"></div>
 
 <nav class="side-index" aria-label="Content">
   <div class="side-index-heading">Content</div>
