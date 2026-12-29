@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#26332f">
+<title>Tiny Wake-up Drama — Blackboard Cover Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#26332f}
+body{min-height:100svh;color:#f3f0e7;font-family:'Patrick Hand','Comic Sans MS',cursive}
+.board{position:relative;isolation:isolate;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:90px 7vw 70px;background-color:#26332f;background-image:radial-gradient(ellipse at 18% 22%,rgba(255,255,255,.035),transparent 38%),radial-gradient(ellipse at 82% 76%,rgba(0,0,0,.13),transparent 44%),repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 4px)}
+.board:before{content:"";position:absolute;inset:20px;border:1px solid rgba(235,235,220,.18);pointer-events:none}
+.board:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+.content{width:min(100%,1050px);text-align:center;text-shadow:0 0 1px rgba(255,255,255,.55),0 1px 2px rgba(255,255,255,.14)}
+h1{margin:0 0 18px;font:700 clamp(54px,8vw,104px)/1.08 'Kalam','Patrick Hand',cursive;letter-spacing:-.035em;color:#f4f1e8}
+.subtitle{margin:0;font:400 clamp(20px,2.5vw,30px)/1.5 'Patrick Hand',cursive;color:#d7ded3;letter-spacing:.015em}
+.divider{width:min(190px,28vw);height:1px;margin:38px auto 30px;background:linear-gradient(90deg,transparent,rgba(240,239,224,.55),transparent)}
+.slogan{font:400 clamp(22px,2.5vw,32px)/1.35 'Kalam',cursive;color:#eeeadd}
+.slogan span{display:block}
+.slogan span:nth-child(2){padding-left:4%}
+.slogan span:nth-child(3){padding-left:8%}
+.cn{margin:25px 0 0;font:400 clamp(16px,1.8vw,21px)/1.8 'Kalam',cursive;color:#cbd5c9}
+.note{position:absolute;bottom:27px;left:0;right:0;text-align:center;color:rgba(235,235,220,.48);font:14px 'Patrick Hand',cursive;letter-spacing:.08em}
+@media(max-width:600px){.board{padding:65px 9vw 65px}.board:before{inset:10px}h1{font-size:clamp(43px,11vw,65px)}.subtitle{font-size:19px}.divider{margin:28px auto 22px}.slogan{font-size:22px}.cn{font-size:15px}}
+</style>
+</head>
+<body>
+<main class="board">
+  <div class="content">
+    <h1>Tiny Wake-up Drama</h1>
+    <p class="subtitle">A personal AI-assisted animation project by Er Wen</p>
+    <div class="divider" aria-hidden="true"></div>
+    <div class="slogan">
+      <span>To wake up or to sleep in is an internal war we fight</span>
+      <span>day in, day out</span>
+      <span>no Switzerland in between</span>
+    </div>
+    <p class="cn" lang="zh">赖床，就是天人交战到最后人失败了的结果。<br>就算有全宇宙的理由能诠释去清醒的意义，也敌不过我当时的困意。</p>
+  </div>
+  <div class="note">BLACKBOARD COVER · DESIGN PREVIEW</div>
+</main>
+</body>
+</html>
