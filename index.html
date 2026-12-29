@@ -469,21 +469,21 @@ html,body{background:#f4efdf!important;background-image:none!important}
 /* Floating reflective journal entrance */
 .journal-float{position:fixed;right:20px;top:calc(50% + 130px);bottom:auto;z-index:75;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--ink);text-decoration:none;filter:drop-shadow(0 8px 12px #24282024);animation:journal-drift 4s ease-in-out infinite}
 .journal-float-copy{order:2;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
-.journal-float-title{font:600 16px/1.15 'Fraunces',Georgia,serif;letter-spacing:-.02em;color:#344238}
-.journal-float-subtitle{font:500 10px/1.25 'DM Sans',Arial,sans-serif;letter-spacing:.035em;color:#68766c}
-.journal-mini-book{position:relative;display:block;width:50px;height:62px;transform:rotate(5deg);perspective:100px}
+.journal-float-title{font:600 18px/1.15 'Fraunces',Georgia,serif;letter-spacing:-.02em;color:#344238}
+.journal-float-subtitle{font:600 15px/1.3 'Fraunces',Georgia,serif;letter-spacing:-.015em;color:#68766c}
+.journal-mini-book{position:relative;display:block;width:62px;height:76px;transform:rotate(5deg);perspective:100px}
 .journal-mini-book:before{content:'';position:absolute;inset:5px 2px 2px 8px;border-radius:4px 7px 7px 4px;background:repeating-linear-gradient(90deg,#e8dfc9 0 2px,#c9bea6 2px 3px);box-shadow:2px 3px 5px #24282035}
 .journal-book-cover{position:absolute;inset:1px 7px 5px 1px;border-radius:4px 7px 7px 4px;background:linear-gradient(105deg,#263b31 0%,#405744 72%,#263b31 100%);border:1px solid #1f3028;box-shadow:inset 3px 0 0 #71806a55,inset -2px 0 0 #17251e55,2px 4px 7px #24282035}
 .journal-book-cover:before{content:'';position:absolute;inset:7px 6px 7px 9px;border:1px solid #d8c9a4a6;border-radius:2px}
-.journal-book-cover:after{content:'✿';position:absolute;left:50%;top:50%;transform:translate(-50%,-54%);font:20px Georgia,serif;color:#e4d5b3;text-shadow:0 1px 1px #17251e}
+.journal-book-cover:after{content:'✿';position:absolute;left:50%;top:50%;transform:translate(-50%,-54%);font:24px Georgia,serif;color:#e4d5b3;text-shadow:0 1px 1px #17251e}
 .journal-book-spine{position:absolute;left:6px;top:3px;bottom:6px;width:5px;border-left:1px solid #b9a98288;border-right:1px solid #17251e88;z-index:2}
 .journal-book-ribbon{position:absolute;right:11px;bottom:-3px;width:8px;height:20px;background:#a85e49;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%);z-index:3}
-.journal-hand{position:absolute;left:-19px;top:50%;right:auto;bottom:auto;z-index:4;font:27px/1 Georgia,serif;color:#a85e49;text-shadow:0 2px 2px #eee7d9;transform:translateY(-50%) rotate(-24deg);animation:journal-tap 1.25s ease-in-out infinite}
+.journal-hand{position:absolute;left:-19px;top:50%;right:auto;bottom:auto;z-index:4;font:31px/1 Georgia,serif;color:#a85e49;text-shadow:0 2px 2px #eee7d9;transform:translateY(-50%) rotate(-24deg);animation:journal-tap 1.25s ease-in-out infinite}
 @keyframes journal-drift{0%,100%{translate:0 0}50%{translate:0 -5px}}
 @keyframes journal-tap{0%,100%{translate:0 0;rotate:0deg}45%{translate:-3px 4px;rotate:-7deg}65%{translate:-1px 1px;rotate:-3deg}}
 .journal-float:hover .journal-mini-book{transform:rotate(0deg) translateY(-3px);transition:transform .25s ease}
 .journal-float:focus-visible{outline:2px solid #a85e49;outline-offset:7px;border-radius:8px}
-@media(max-width:600px){.journal-float{right:8px;top:calc(50% + 130px);bottom:auto;gap:2px}.journal-float-title{font-size:14px}.journal-float-subtitle{font-size:9px}.journal-mini-book{width:45px;height:56px}.journal-hand{font-size:23px;left:-18px}}
+@media(max-width:600px){.journal-float{right:8px;top:calc(50% + 130px);bottom:auto;gap:2px}.journal-float-title{font-size:16px}.journal-float-subtitle{font-size:13px}.journal-mini-book{width:55px;height:68px}.journal-hand{font-size:28px;left:-20px}}
 @media(prefers-reduced-motion:reduce){.journal-float,.journal-hand{animation:none}}
 </style></head>
 <body><a class="journal-float" href="https://erwenvalerie.github.io/tiny-wakeup-drama-reflection/journal.html" aria-label="Open Reflective Journal: Human–AI Co-Creation">
